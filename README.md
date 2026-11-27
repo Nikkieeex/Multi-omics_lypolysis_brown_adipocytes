@@ -2,6 +2,8 @@
 
 This GitHub repository is made for the omics project. In this repository there are four individual logbooks from the group members. In these logbooks the code and the work that each person did during the project is written down.
 
+You can read the result in the file Scientific_paper_finalV.pdf
+
 ## Goal of this repository
 
 The goal of this GitHub page is to keep the project work clear and reproducible. By saving the code and the explanation of the steps, it is possible to see what has been done during the project and who worked on which part.
